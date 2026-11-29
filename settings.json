@@ -8,15 +8,15 @@
       "discountRetailPercent": 0
     },
     "chocolates_accessories": {
-      "retailMargin": 20,
       "roundTo": 1000,
-      "discountRetailPercent": 0
+      "discountRetailPercent": 0,
+      "retailMargin": 20
     },
     "cosmetics": {
-      "discountWholesalePercent": 0,
       "discountRetailPercent": 0,
+      "wholesaleMargin": 15,
       "retailMargin": 15,
-      "wholesaleMargin": 15
+      "discountWholesalePercent": 0
     },
     "cottons": {
       "roundTo": 1,
@@ -30,13 +30,13 @@
     },
     "daily_offers": {
       "retailMargin": 0,
-      "discountRetailPercent": 0,
-      "roundTo": 1
+      "roundTo": 1,
+      "discountRetailPercent": 0
     },
     "deodorants_splash": {
-      "discountRetailPercent": 0,
+      "roundTo": 1000,
       "retailMargin": 20,
-      "roundTo": 1000
+      "discountRetailPercent": 0
     },
     "electronics": {
       "discountRetailPercent": 0,
@@ -44,9 +44,9 @@
       "roundTo": 1000
     },
     "gift_wrapping": {
-      "retailMargin": 20,
       "discountRetailPercent": 0,
-      "roundTo": 1000
+      "roundTo": 1000,
+      "retailMargin": 20
     },
     "hair_dyes": {
       "retailMargin": 20,
@@ -54,78 +54,78 @@
       "roundTo": 1000
     },
     "jad_oil_wholesale": {
-      "retailMargin": 0,
       "discountRetailPercent": 0,
+      "retailMargin": 0,
       "roundTo": 1
     },
     "jad_perfumes": {
-      "retailMargin": 0,
+      "discountRetailPercent": 0,
       "roundTo": 1,
-      "discountRetailPercent": 0
+      "retailMargin": 0
     },
     "lingerie": {
-      "wholesaleMargin": 0,
       "discountWholesalePercent": 0,
+      "discountRetailPercent": 0,
       "retailMargin": 12,
-      "discountRetailPercent": 0
+      "wholesaleMargin": 0
     },
     "makeup": {
-      "roundTo": 1000,
+      "discountRetailPercent": 0,
       "retailMargin": 20,
-      "discountRetailPercent": 0
+      "roundTo": 1000
     },
     "perfumes": {
-      "discountWholesalePercent": 0,
-      "wholesaleMargin": 0,
       "retailMargin": 20,
-      "discountRetailPercent": 0
+      "discountRetailPercent": 0,
+      "wholesaleMargin": 0,
+      "discountWholesalePercent": 0
     },
     "ready_perfumes": {
       "discountRetailPercent": 0,
-      "roundTo": 1000,
-      "retailMargin": 20
+      "retailMargin": 20,
+      "roundTo": 1000
     }
   },
   "subCategorySettings": {
     "تنسيقات هدايا": {
-      "category": "gift_wrapping",
+      "retailMargin": 0,
       "roundTo": 1,
-      "retailMargin": 0
+      "category": "gift_wrapping"
     },
     "زيوت شركة cbl الفرنسية": {
-      "category": "jad_oil_wholesale",
       "retailMargin": 70,
+      "category": "jad_oil_wholesale",
       "roundTo": 1
     },
     "زيوت شركة اروما سنت الانكليزية": {
-      "roundTo": 1,
       "retailMargin": 50,
-      "category": "jad_oil_wholesale"
+      "category": "jad_oil_wholesale",
+      "roundTo": 1
     },
     "زيوت شركة سوزيو وشاربوت الفرنسية": {
       "category": "jad_oil_wholesale",
-      "retailMargin": 30,
-      "roundTo": 1
+      "roundTo": 1,
+      "retailMargin": 30
     },
     "زيوت شركة لوزي السويسرية": {
-      "category": "jad_oil_wholesale",
+      "retailMargin": 30,
       "roundTo": 1,
-      "retailMargin": 30
+      "category": "jad_oil_wholesale"
     },
     "زيوت شركة هيرمان الالمانية": {
-      "category": "jad_oil_wholesale",
       "roundTo": 1,
-      "retailMargin": 30
+      "retailMargin": 30,
+      "category": "jad_oil_wholesale"
     },
     "صبغات شعر": {
+      "category": "hair_dyes",
       "roundTo": 1,
-      "retailMargin": 5,
-      "category": "hair_dyes"
+      "retailMargin": 5
     },
     "صناديق واكياس تغليف": {
+      "category": "gift_wrapping",
       "roundTo": 1,
-      "retailMargin": 0,
-      "category": "gift_wrapping"
+      "retailMargin": 0
     },
     "هدايا عيد ام": {
       "roundTo": 1,
@@ -134,8 +134,8 @@
     },
     "هدايا فالنتاين": {
       "category": "gift_wrapping",
-      "roundTo": 1,
-      "retailMargin": 0
+      "retailMargin": 0,
+      "roundTo": 1
     },
     "هدايا معلم": {
       "retailMargin": 0,
@@ -150,26 +150,6 @@
   },
   "subCategories": {
     "daily_new": [],
-    "ready_perfumes": [],
-    "jad_perfumes": [
-      "عطورات جاد",
-      "اكسسوارات وعبوات عطور"
-    ],
-    "jad_oil_wholesale": [
-      "زيوت شركة لوزي السويسرية",
-      "زيوت شركة هيرمان الالمانية",
-      "زيوت شركة سوزيو وشاربوت الفرنسية",
-      "زيوت شركة cbl الفرنسية",
-      "زيوت شركة اروما سنت الانكليزية"
-    ],
-    "daily_offers": [],
-    "chocolates_accessories": [],
-    "cottons": [
-      "نسائي",
-      "رجالي",
-      "ولادي",
-      "لانجري"
-    ],
     "gift_wrapping": [
       "هدايا فالنتاين",
       "هدايا عيد ام",
@@ -177,6 +157,13 @@
       "هدايا مناسبات",
       "تنسيقات هدايا",
       "صناديق واكياس تغليف"
+    ],
+    "ready_perfumes": [],
+    "cottons": [
+      "نسائي",
+      "رجالي",
+      "ولادي",
+      "لانجري"
     ],
     "beauty_care": [
       "عناية بشرة",
@@ -187,42 +174,55 @@
       "عناية صحية",
       "مستلزمات اطفال"
     ],
+    "daily_offers": [],
     "makeup": [
       "مكياج عيون وحواجب",
       "مكياج شفاه",
       "مكياج وجه",
       "اظلال وهايلايتر"
     ],
+    "chocolates_accessories": [],
     "electronics": [],
-    "deodorants_splash": [
-      "مزيل تعرق",
-      "سبلاش"
-    ],
     "hair_dyes": [
       "صبغات شعر",
       "صبغة سائلة",
       "شامبو صبغة",
       "مواد للصبغة"
+    ],
+    "deodorants_splash": [
+      "مزيل تعرق",
+      "سبلاش"
+    ],
+    "jad_oil_wholesale": [
+      "زيوت شركة لوزي السويسرية",
+      "زيوت شركة هيرمان الالمانية",
+      "زيوت شركة سوزيو وشاربوت الفرنسية",
+      "زيوت شركة cbl الفرنسية",
+      "زيوت شركة اروما سنت الانكليزية"
+    ],
+    "jad_perfumes": [
+      "عطورات جاد",
+      "اكسسوارات وعبوات عطور"
     ]
   },
   "promoBarData": {
-    "fixed": {
-      "text": "تم تحديد السعر بالعملة القديمة لسهولة القراءة",
-      "bgColor": "#dbc051",
-      "textColor": "#000000",
-      "enabled": true
-    },
     "marquee": {
       "itemBgColor": "#ffdc82",
-      "textColor": "#1a0c1e",
-      "bgColor": "#380000",
-      "direction": "ltr",
+      "speed": 15,
       "items": [
         "بدء التشغييل التجريبي",
         "متجر شركة جاد الالكتروني"
       ],
-      "speed": 15,
+      "direction": "ltr",
+      "textColor": "#1a0c1e",
+      "bgColor": "#380000",
       "pulseEnabled": true
+    },
+    "fixed": {
+      "bgColor": "#dbc051",
+      "text": "تم تحديد السعر بالعملة القديمة لسهولة القراءة",
+      "textColor": "#000000",
+      "enabled": true
     }
   },
   "categoryOrder": [
