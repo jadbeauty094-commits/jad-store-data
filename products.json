@@ -5313,8 +5313,8 @@
     "costUSD": 2.4167,
     "desc": "",
     "roundTo": 1,
-    "subCategory": "",
-    "category": "",
+    "subCategory": "اظلال وهايلايتر",
+    "category": "makeup",
     "name": "ظل بيوتي سيتي 50 لون 119069"
   },
   {
@@ -5534,7 +5534,7 @@
     "costUSD": 0.8846,
     "discountRetailPercent": 0,
     "category": "makeup",
-    "subCategory": ""
+    "subCategory": "اظلال وهايلايتر"
   },
   {
     "id": "IdzCS27910RnBKq9Mvjd",
@@ -5583,7 +5583,7 @@
     "costUSD": 0.6667,
     "imageUrl": "https://i.ibb.co/dwB66KmL/IMG.jpg",
     "name": "ظل كيس بيوتي لونين 115172",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "retailMargin": 0,
     "status": "متوفر",
     "category": "makeup",
@@ -6168,7 +6168,7 @@
     "manualRetailSYP": 0,
     "category": "makeup",
     "costUSD": 2.4167,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "status": "غير متوفر",
     "discountRetailPercent": 0,
     "name": "تابلت ظل بيوتي سيتي مع حمرة خد 119069",
@@ -7537,7 +7537,7 @@
     "imageUrl": "https://res.cloudinary.com/qvsfezzw/image/upload/v1787389039/lsb8chcqe6k5suy18bf8.webp",
     "retailMargin": 0,
     "desc": "",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "status": "متوفر"
   },
   {
@@ -7857,7 +7857,7 @@
     "id": "RtEZDpoxmAkPTTlaaAwm",
     "name": "ظل دودو غيرل 28 لون 119050",
     "status": "متوفر",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "category": "makeup",
     "discountRetailPercent": 0,
     "costUSD": 1.8333,
@@ -8086,7 +8086,7 @@
     "id": "SYeEIkf9OMJjII9fU7Gj",
     "costUSD": 1.375,
     "manualRetailSYP": 0,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "imageUrl": "https://i.ibb.co/C5t18v6T/IMG.jpg",
     "status": "متوفر",
     "name": "ظل دودو غيرل 12 لون 119047",
@@ -8146,7 +8146,7 @@
     "category": "makeup",
     "retailMargin": 0,
     "desc": "",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "manualRetailSYP": 0,
     "costUSD": 1.5833
   },
@@ -9594,7 +9594,7 @@
     "manualRetailSYP": 0,
     "category": "makeup",
     "costUSD": 2.5,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "name": "ظل دودو غيرل 39 لون 1170349",
     "status": "غير متوفر",
     "desc": "",
@@ -10841,7 +10841,7 @@
     "category": "makeup",
     "desc": "",
     "roundTo": 1,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "retailMargin": 0,
     "manualRetailSYP": 0
   },
@@ -11698,7 +11698,7 @@
     "category": "makeup",
     "name": "ظل بيوتي سيتي 54 لون119069",
     "discountRetailPercent": 0,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "costUSD": 2.4167
   },
   {
@@ -12070,15 +12070,16 @@
   {
     "id": "fzm6KYxd518736nBrHI8",
     "name": "طقم سفنجات 4 مع فراشي ظل راسين 4/ 115004",
-    "subCategory": "ادوات تجميل",
+    "subCategory": "مكياج وجه",
     "manualRetailSYP": 0,
-    "category": "beauty_care",
+    "category": "makeup",
     "imageUrl": "https://i.ibb.co/fzyqYP23/IMG-20260706-141104.jpg",
     "discountRetailPercent": 0,
     "retailMargin": 0,
     "desc": "",
     "costUSD": 0.25,
-    "status": "متوفر"
+    "status": "متوفر",
+    "roundTo": 1
   },
   {
     "id": "g1n23UPfGuxK8fZatf4p",
@@ -13184,7 +13185,7 @@
     "desc": "",
     "roundTo": 1,
     "imageUrl": "https://i.ibb.co/ZzbjLSLp/IMG.jpg",
-    "subCategory": ""
+    "subCategory": "اظلال وهايلايتر"
   },
   {
     "id": "kLUhCojSA2waKcXbUBSm",
@@ -13446,7 +13447,7 @@
     "status": "متوفر",
     "category": "makeup",
     "desc": "",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "name": "ظل رومانتك 12 لون 1040564",
     "manualRetailSYP": 0,
     "imageUrl": "https://i.ibb.co/35CG3PC7/IMG.jpg",
@@ -15978,7 +15979,7 @@
     "name": "ظل بيوتي سيتي 42 لون 119069",
     "discountRetailPercent": 0,
     "status": "متوفر",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "imageUrl": "https://res.cloudinary.com/qvsfezzw/image/upload/v1787388751/bjfrhel1zihj11bxpopb.webp",
     "roundTo": 1
   },
@@ -16231,7 +16232,7 @@
     "manualRetailSYP": 0,
     "desc": "",
     "discountRetailPercent": 0,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "status": "متوفر",
     "roundTo": 1
   },
@@ -16335,7 +16336,7 @@
     "status": "متوفر",
     "name": "ظل غلاتر سيدي 115080",
     "costUSD": 1.1785,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "manualRetailSYP": 0,
     "discountRetailPercent": 0,
     "roundTo": 1,
@@ -16505,7 +16506,7 @@
   {
     "id": "xC2jVtKnb9rkXNMKVgnS",
     "name": "ظل دودو غيرل قلب 12 لون 119053",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "imageUrl": "https://i.ibb.co/PzWhK4Bb/IMG.jpg",
     "manualRetailSYP": 0,
     "status": "متوفر",
@@ -16802,7 +16803,7 @@
   },
   {
     "id": "yFi41hhseDhyWmpL8wOl",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "costUSD": 2.4167,
     "category": "makeup",
     "discountRetailPercent": 0,
@@ -17124,7 +17125,7 @@
     "id": "zXMAV8lwE70nsynlX7b2",
     "manualRetailSYP": 0,
     "imageUrl": "https://i.ibb.co/N6CP4v2x/IMG.jpg",
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "desc": "",
     "roundTo": 1,
     "retailMargin": 0,
@@ -17184,7 +17185,7 @@
     "roundTo": 1,
     "name": "ظل دودو غيرل 10 الوان 119052",
     "costUSD": 0.7292,
-    "subCategory": "",
+    "subCategory": "اظلال وهايلايتر",
     "discountRetailPercent": 0,
     "status": "متوفر",
     "imageUrl": "https://i.ibb.co/8nr25pSw/IMG.jpg"
